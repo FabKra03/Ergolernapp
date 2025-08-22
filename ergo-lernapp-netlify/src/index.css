@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* basic styles */
+.btn { @apply inline-flex items-center justify-center rounded-lg px-3 py-2 text-sm font-medium border bg-white hover:bg-slate-50; }
+.btn-primary { @apply bg-slate-900 text-white hover:bg-slate-800 border-slate-900; }
+.card { @apply rounded-2xl border bg-white shadow-sm; }
+.card-header { @apply border-b bg-slate-50/60 px-4 py-3 rounded-t-2xl; }
+.card-title { @apply text-base font-semibold; }
+.card-content { @apply p-4; }
+.input { @apply w-full rounded-lg border px-3 py-2 text-sm; }
+.textarea { @apply w-full rounded-lg border px-3 py-2 text-sm; }
+.badge { @apply inline-flex items-center rounded-full border px-2 py-0.5 text-xs; }
+.badge-secondary { @apply bg-slate-100 border-slate-200 text-slate-700; }
+.badge-outline { @apply border-slate-300 text-slate-600; }

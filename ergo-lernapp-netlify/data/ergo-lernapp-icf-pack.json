@@ -1,0 +1,255 @@
+{
+  "cards": [
+    {
+      "id": "75716a7d-f17d-4c79-8082-f9bdea8e9dab",
+      "topic": "ICF – Grundlagen (RLP)",
+      "front": "Wofür steht ICF und wofür dient sie in der Ergo?",
+      "back": "Internationale Klassifikation der Funktionsfähigkeit, Behinderung und Gesundheit; gemeinsamer Bezugsrahmen, um Funktionszustand, Aktivitäten/Teilhabe sowie Kontextfaktoren zu beschreiben.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "b63c51b9-8e74-43d1-8de8-b3714c444d22",
+      "topic": "ICF – Grundlagen (RLP)",
+      "front": "Wie unterscheidet sich ICF von ICD?",
+      "back": "ICD verschlüsselt Diagnosen/Krankheiten; ICF beschreibt Funktionsfähigkeit, Aktivitäten/Teilhabe und Kontext – also Auswirkungen im Alltag.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "1357a80f-b4d0-49c2-a36d-4e54dee8022a",
+      "topic": "ICF – Grundlagen (RLP)",
+      "front": "Welches Modell liegt der ICF zugrunde?",
+      "back": "Biopsychosoziales Modell: Körperfunktionen/-strukturen, Aktivitäten/Teilhabe und Kontext (Umwelt/Person) wirken zusammen.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "9b9aaa8b-56b5-4e5d-9928-e939b947d44f",
+      "topic": "ICF – Grundlagen (RLP)",
+      "front": "Ziel Nr. 1 der ICF laut Reha-Praxis:",
+      "back": "Gemeinsame Sprache für alle Beteiligten; erleichtert Kommunikation, Dokumentation und Vergleichbarkeit.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "1339143d-3834-40b4-9fcd-164f8aa26cf0",
+      "topic": "ICF – Grundlagen (RLP)",
+      "front": "Ist die ICF ein Assessment?",
+      "back": "Nein. Die ICF ist eine Klassifikation/Struktur. Assessments werden passend ausgewählt, um Probleme zu messen.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "0484066e-fe62-47b8-b52f-b0113e387c69",
+      "topic": "ICF – Codes & Begriffe",
+      "front": "Buchstaben der ICF: Was bedeuten b, s, d, e?",
+      "back": "b = Körperfunktionen, s = Körperstrukturen, d = Aktivitäten/Teilhabe, e = Umweltfaktoren.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "80e45d33-9598-4114-9ddf-d175c44ac930",
+      "topic": "ICF – Codes & Begriffe",
+      "front": "Definiere ‚Aktivität‘ vs. ‚Teilhabe‘ in der ICF.",
+      "back": "Aktivität: Durchführung einer Aufgabe/Handlung; Teilhabe: Einbezogensein in eine Lebenssituation/ -rolle.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "c6903e05-1a38-4a92-b3ed-3c73908b8be8",
+      "topic": "ICF – Codes & Begriffe",
+      "front": "Was beschreibt ‚Leistungsfähigkeit‘ (capacity) vs. ‚Leistung‘ (performance)?",
+      "back": "Capacity: bestmögliches Können unter standardisierten Bedingungen; Performance: was die Person üblicherweise in ihrer Umwelt tatsächlich tut.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "5e99c4c7-b421-4f52-84a6-8a05490a5202",
+      "topic": "ICF – Codes & Begriffe",
+      "front": "Was sind ‚Schädigungen‘ (impairments) in der ICF?",
+      "back": "Negative Veränderungen an Körperfunktionen oder -strukturen (Abweichung/Verlust).",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "45118f04-c3b2-4230-8155-cb27708954d8",
+      "topic": "ICF – Codes & Begriffe",
+      "front": "Nenne Beispiele für ICF-Codes.",
+      "back": "b280 Schmerz; b710 Gelenkbeweglichkeit; d540 Sich kleiden; e1200 Produkte/Technologien zur persönlichen Mobilität.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "f9f82bf5-a62e-437a-a1fb-b4ee85725902",
+      "topic": "EA – Ergotherapeutisches Assessment",
+      "front": "EA-Auftrag: Womit beginnen (Frau X)?",
+      "back": "Zuerst Klientenfaktoren zusammentragen, dann Items bewerten (Handbuch EA, Bogen ausfüllen) – Bezug zur ICF beachten.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "815ddcc4-da1f-49f3-9f87-52b6f3f0a036",
+      "topic": "EA – Ergotherapeutisches Assessment",
+      "front": "Welche Unterlagen brauchst du für das EA (Frau X)?",
+      "back": "EA-Handbuch, Erhebungsbogen, das Klientenbeispiel (Frau X).",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "85a140e2-f3cd-4403-be21-0ce5f9609b28",
+      "topic": "EA – Ergotherapeutisches Assessment",
+      "front": "Wie wählst du Assessments aus (ICF-basiert)?",
+      "back": "Nach betroffenen Komponenten: z. B. Dynamometer für Handkraft (b730), COPM für Aktivität/Teilhabe (d-Bereich).",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "ebd16a50-4813-4544-aa72-808f54323e17",
+      "topic": "Fallbeispiel – Frau X (Apoplex)",
+      "front": "Frau X: Leitsymptome und Diagnosen kurz zusammenfassen.",
+      "back": "Mediainsult links, Hemiparese rechts, Aphasie, Dyspraxie; Adipositas, Hypertonie, VHF/Arrhythmie; Hypakusis; Schulter-Sub­luxa­tion rechts.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "d530c357-47dc-4433-b51f-37edb73d849e",
+      "topic": "Fallbeispiel – Frau X (Apoplex)",
+      "front": "Frau X: Hinweise für betroffene ICF-Komponenten?",
+      "back": "b: neuromuskuloskeletale Funktionen, Schmerz/Antrieb/Schlaf ggf.; s: Strukturen der oberen Extremität; d: An-/Auskleiden, Waschen, Transfers; e/p: Wohnumfeld (Treppen, Schwellen), Unterstützung durch Tochter.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "91793ce2-a7fd-4594-8193-993a6f8c71d2",
+      "topic": "Fallbeispiel – Frau X (Apoplex)",
+      "front": "Frau X: 3 priorisierte Betätigungsprobleme (d-Bereich)?",
+      "back": "Selbstversorgung (Waschen/Ankleiden), Toilettentransfer/Intimhygiene, Essen (Besteckhandhabung) – jeweils mit Sicherheitsaspekten.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "e27edf78-75b6-4b67-833b-f12e487b5cb7",
+      "topic": "Fallbeispiel – Frau X (Apoplex)",
+      "front": "Frau X: 3 geeignete Assessments?",
+      "back": "COPM (Ziele/Leistung/Zufriedenheit), MFT/Dynamometer (Kraft), Assessment der Dyspraxie/Apraxie (z. B. TULIA/Auswahl je Einrichtung) + Beobachtungstransfers.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "b7fc9ef6-1b03-46ed-aec3-de7718bb50d7",
+      "topic": "Fallbeispiel – Frau X (Apoplex)",
+      "front": "Frau X: 2 SMART-Ziele (1 Woche) formulieren.",
+      "back": "1) Frau X wäscht Gesicht/Oberkörper im Duschstuhl mit verbaler Starthilfe zu 3/5 Teilschritten. 2) Transfer WC: mit Aufsteh-Hilfe und verbaler Anleitung, 2 von 3 Versuchen sicher.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "f65c914f-ac3e-448b-b3ee-6bb3e18c5b0a",
+      "topic": "Fallbeispiel – Frau X (Apoplex)",
+      "front": "Frau X: 3 Umweltfaktoren, die zu planen sind (e-Bereich).",
+      "back": "Treppen (Geländer, evtl. TH), Türschwellen/Teppiche (Sturzgefahr), Telefon/Kommunikation (Erreichbarkeit, Platzierung, ggf. einfache Ruflösung).",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "69e4b2e1-bc78-4cec-aa8e-bbb7a38c7556",
+      "topic": "Med./Sozialwiss. Grundlagen",
+      "front": "Welcher Paradigmenwechsel betrifft die Ergotherapie seit den 1980ern?",
+      "back": "Vom biomedizinischen zum holistischen, biopsychosozialen Verständnis mit Fokus auf Funktionsfähigkeit und Teilhabe.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "5fb58241-ff10-432b-829d-1e09079a4ebf",
+      "topic": "Med./Sozialwiss. Grundlagen",
+      "front": "Salutogenese vs. Pathogenese in einem Satz.",
+      "back": "Salutogenese betont Ressourcen und Entstehung von Gesundheit, nicht nur Krankheitsursachen.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "c88d2b5d-12c0-4056-a641-d31b75ab5319",
+      "topic": "Med./Sozialwiss. Grundlagen",
+      "front": "Nenne 2 Herausforderungen für die ET (wissenschaftlich/Versorgung).",
+      "back": "Wirksamkeitsnachweise (EBP/QM) und klienten-/bedarfsorientierte Versorgung; Qualitätssicherung ausbauen.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "d95992d3-2193-47a9-9da9-c0e0f3d7993e",
+      "topic": "ICF – Grundlagen (RLP)",
+      "front": "Warum ist die ICF für die Ergotherapie besonders nützlich?",
+      "back": "Sie schafft eine gemeinsame Sprache, strukturiert die Problemanalyse und unterstützt Zielpriorisierung und Maßnahmewahl.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "17e12a90-55b9-4983-a8c2-efa8b49b2fbc",
+      "topic": "ICF – Codes & Begriffe",
+      "front": "Ordne zu: s – b – e – d.",
+      "back": "Körperstrukturen – Körperfunktionen – Umweltfaktoren – Aktivitäten/Teilhabe.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "d01816e6-f775-4105-94d9-2a6b5a34852c",
+      "topic": "ICF – Codes & Begriffe",
+      "front": "Gemessene Handkraft mit Dynamometer: welche Komponente?",
+      "back": "Körperfunktion (b).",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "36c2ebb5-e3a5-448f-ac78-78ae12df42b3",
+      "topic": "ICF – Codes & Begriffe",
+      "front": "Transfer Rollstuhl→Toilette überprüfen: welche Komponente?",
+      "back": "Aktivität (d).",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    },
+    {
+      "id": "b37cddb5-21bf-4e49-b9be-453aee1772db",
+      "topic": "ICF – Codes & Begriffe",
+      "front": "Sturzgefahr im Haus bei beginnender Demenz: Fokus-Komponente?",
+      "back": "Umweltfaktoren (e) in Interaktion mit Aktivität/Teilhabe.",
+      "box": 1,
+      "createdAt": 1755892633599,
+      "updatedAt": 1755892633599
+    }
+  ],
+  "topics": [
+    "EA – Ergotherapeutisches Assessment",
+    "Fallbeispiel – Frau X (Apoplex)",
+    "ICF – Codes & Begriffe",
+    "ICF – Grundlagen (RLP)",
+    "Med./Sozialwiss. Grundlagen"
+  ],
+  "normwerte": []
+}
